@@ -17,7 +17,7 @@ The following documents provide a high-level overview of the system's design and
 - [Deployment](docs/deployment.md) — containerized deployment, reverse proxy, HTTPS, and environment separation.
 - [Core Features](docs/features.md) — a concise summary of the main business modules.
 
-# Overview
+## Overview
 
 The system centralizes several business workflows in one application, with role-based access and a multilingual interface.
 
