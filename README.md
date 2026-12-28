@@ -6,7 +6,17 @@ A modular ERP platform designed to support the daily operations of a flexible in
 
 This repository presents the project as a technical case study. The production application's source code and company data are kept private.
 
-## Overview
+
+## Documentation
+
+The following documents provide a high-level overview of the system's design and implementation approach:
+
+- [Architecture](docs/architecture.md) — application structure, services, and communication flow.
+- [Authentication and Authorization](docs/authentication.md) — session handling, JWT, and role-based access control.
+- [Database Design](docs/database.md) — data domains, relationships, migrations, and transaction handling.
+- [Deployment](docs/deployment.md) — containerized deployment, reverse proxy, HTTPS, and environment separation.
+
+# Overview
 
 The system centralizes several business workflows in one application, with role-based access and a multilingual interface.
 
@@ -77,7 +87,7 @@ This public repository is a documentation and portfolio presentation of the proj
 
 ## Author
 
-**Mohammed Amin Zeghlache**  
+**Mohammed Mohammed El Amin Zeghlache**  
 Junior Full-Stack Developer
 
 - GitHub: [MohaZeg](https://github.com/MohaZeg)
