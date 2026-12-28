@@ -77,7 +77,7 @@ This public repository is a documentation and portfolio presentation of the proj
 
 ## Author
 
-**Amin Zeghlache**  
+**Mohammed Amin Zeghlache**  
 Junior Full-Stack Developer
 
 - GitHub: [MohaZeg](https://github.com/MohaZeg)
